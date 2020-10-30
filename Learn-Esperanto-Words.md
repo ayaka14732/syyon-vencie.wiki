@@ -3,16 +3,23 @@ Format: **word** meaning // English cognates
 # -o
 
 - **akvo** water 水 // aquarium 水族館
+- **avo** grandfather 祖父 // atavism 返祖現象 (_at-_+_avus_, beyond grandfather)
 - **frazo** (grammar) sentence 句子 // phrase 短語
 - **gazeto** gazette, newspaper, magazine 報紙 // gazette 報紙
+- **infano** child 兒童 // infant 嬰兒
 - **lakto** milk 牛奶 // lactose 乳糖; latte 拿鐵，牛奶 \[拿鐵到底是什麼？\]
+- **libro** a book 書 // library 圖書館
 - **neĝo** snow 雪 // niveous 雪白的; neve 冰原，粒雪
+- **pomo** apple 蘋果 // pomaceous 蘋果的
+- **ruĝo** the color red 紅色 // rouge 胭脂 \[日文：ルージュ 口紅\]
 - **tago** day 一天; midday 正午 // dawn 黎明
+- **verdo** the color green 綠色 // verdant 青翠的，翠綠的
 - **ĵurnalo** newspaper 報紙 // journal 期刊，報紙，日記
 
 # -i
 
 - **diri** to say, tell 説，告訴 // dictate 命令，口述，使聽寫; predict 預言 (to tell before)
+- **doni** to give 給 // donate 捐贈
 - **kanti** (intransitive) to sing 唱歌 // chant 聖歌，讚美詩
 - **komenci** (transitive) to start, begin 開始 // commencement 開始，畢業典禮
 - **kompreni** (transitive) to understand 理解 // comprehensible 可理解的
@@ -25,8 +32,9 @@ Format: **word** meaning // English cognates
 - **renkontiĝi** (intransitive) to meet 見面 // encounter 遇到
 - **skribi** to write 寫 // inscribe 題寫，雕刻; transcribe 轉錄
 - **vidi** (transitive) to see 看 // video 視頻，影片
+- **voli** (transitive) to wish, to want 希望，想要 // volition 意志; will 決心
 
 # -a
 
-- **bongusta** tasty 美味的 // disgusting 噁心的 (distasteful) \[日文：不味い\]; gustation 味覺
+- **bongusta** tasty 美味的 // disgusting 噁心的 (distasteful) \[日文：不味い 不好吃\]; gustation 味覺
 - **feliĉa** (of a person) full of well-being, happy; (of a thing) providing happiness 幸福的; (of a person) coming out well, fortunate 幸運的; (of a thing) working out well, felicitous, favorable, successful // felicitous 幸福的，恰當的
