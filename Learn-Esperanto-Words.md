@@ -43,7 +43,7 @@
 | loĝi | to live (in a dwelling), reside 居住 | lodge 屋舍，寄宿<br>dislodge 驅逐 |
 | ludi | to play 玩<br>to play 演奏 | ludicrous 荒謬的<br>interlude 插曲，幕間節目 (between plays) |
 | manĝi | to eat 吃 | munchies 零食，小點心<br>masticate 咀嚼 |
-| paroli | to speak, talk<br>to speak 説 | parole 假釋，宣誓後釋放<br>parable 寓言 |
+| paroli | to speak, talk<br>to speak 説 | parlance 説法，術語<br>parable 寓言 |
 | pluvi | to rain 下雨 | pluvial 洪水的，多雨的<br>antediluvian 陳舊的，上古的，大洪水前的 (before the flood) |
 | renkontiĝi | to meet 見面 | encounter 遇到 |
 | skribi | to write 寫 | inscribe 題寫，雕刻<br>transcribe 轉錄 |
@@ -58,8 +58,9 @@
 | dolĉa | sweet 甜的，甜美的 | dulcet 甜美的，悦耳的 |
 | feliĉa | full of well-being, happy 幸福的 | felicitous 幸福的，恰當的 |
 
-# others
+# misc.
 
 | Word | Meaning | English Cognates |
 | :- | :- | :- |
 | ambaŭ | both 两者都 | ambiguous 模稜兩可的<br>ambidextrous 雙手靈巧的 |
+| sen | without 沒有 | sans 無 |
