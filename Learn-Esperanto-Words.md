@@ -24,6 +24,7 @@
 | oleo | oil 油 | oleomargarine 人造奶油 |
 | pomo | apple 蘋果 | pomaceous 蘋果的 |
 | pordo | door, gate 門 | portal 門户，入口 |
+| posteno | job, position 工作，職位 | position 職位 |
 | poŝo | pocket 口袋 | pocket 口袋 |
 | ruĝo | red 紅色 | rouge 胭脂 |
 | seĝo | seat, chair 座位，椅子 | seat 座位 |
@@ -41,8 +42,10 @@
 | Word | Meaning | English Cognates |
 | :- | :- | :- |
 | aĉeti | to buy; to purchase 買 | accept 接受 |
+| aŭskulti | to listen 聽 | auscultation 聽診 |
 | diri | to say, tell 説，告訴 | dictate 命令，口述，使聽寫<br>predict 預言 (to tell before) |
 | doni | to give 給 | donate 捐贈 |
+| fari | to do, to make 做 | facilitate 促進 |
 | fari | to do; to make 做 | counterfeit 偽造 (_contre-_+_faire_) |
 | kanti | to sing 唱歌 | chant 聖歌，讚美詩 |
 | kaŝi | to hide 隱藏 | cache 隱藏物，高速緩存 |
@@ -50,6 +53,7 @@
 | kompreni | to understand 理解 | comprehensible 可理解的 |
 | kreski | to grow 生長 | increase 增長<br>create 創建 |
 | kuiri | to cook 烹飪 | cook 烹飪 |
+| kuraci | to treat (medically) 治療 | cure 治療 |
 | kuri | to run 跑 | precursor 先驅，前兆 (_prae_+_currere_, forerunner) |
 | legi | to read 讀 | legible 易讀的<br>intelligible 可理解的 |
 | loĝi | to live (in a dwelling), reside 居住 | lodge 屋舍，寄宿<br>dislodge 驅逐 |
@@ -58,6 +62,7 @@
 | marŝi | to march 前進 | march 前進 |
 | paroli | to speak, talk<br>to speak 説 | parlance 説法，術語<br>parable 寓言 |
 | pluvi | to rain 下雨 | pluvial 洪水的，多雨的<br>antediluvian 陳舊的，上古的，大洪水前的 (before the flood) |
+| postuli | to require, claim, demand 要求 | expostulate 爭論 |
 | renkontiĝi | to meet 見面 | encounter 遇到 |
 | skribi | to write 寫 | inscribe 題寫，雕刻<br>transcribe 轉錄 |
 | vidi | to see 看 | video 視頻，影片 |
