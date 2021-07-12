@@ -49,23 +49,23 @@ Unicode 标准包含一套統一的漢表意文字 (Han ideographic characters)�
 
 | 範圍 | 版本 | 註釋 |
 | :- | :- | :- |
-| 9FA6-9FB3 | 4.1 | Interoperability with HKSCS standard |
-| 9FB4-9FBB | 4.1 | Interoperability with GB 18030 standard |
-| 9FBC-9FC2 | 5.1 | Interoperability with commercial implementations |
-| 9FC3 | 5.1 | Correction of mistaken unification |
-| 9FC4-9FC6 | 5.2 | Interoperability with ARIB standard |
-| 9FC7-9FCB | 5.2 | Interoperability with HKSCS standard |
-| 9FCC | 6.1 | Interoperability with commercial implementations |
-| 9FCD-9FCF | 8.0 | Interoperability with TGH 2013 standard |
-| 9FD0 | 8.0 | Correction of mistaken unification |
+| 9FA6-9FB3 | 4.1 | 與 HKSCS 標準的互操作性 |
+| 9FB4-9FBB | 4.1 | 與 GB 18030 標準的互操作性 |
+| 9FBC-9FC2 | 5.1 | 與商業實現的互操作性 |
+| 9FC3 | 5.1 | 修正錯誤統合 |
+| 9FC4-9FC6 | 5.2 | 與 ARIB 標準的互操作性 |
+| 9FC7-9FCB | 5.2 | 與 HKSCS 標準的互操作性 |
+| 9FCC | 6.1 | 與商業實現的互操作性 |
+| 9FCD-9FCF | 8.0 | 與 TGH 2013 標準的互操作性 |
+| 9FD0 | 8.0 | 修正錯誤統合 |
 | 9FD1-9FD5 | 8.0 | Miscellaneous urgently needed characters |
-| 9FD6-9FE9 | 10.0 | Ideographs for Slavonic transcription |
-| 9FEA | 10.0 | Correction of mistaken unification |
-| 9FEB-9FED | 11.0 | Ideographs for chemical elements |
-| 9FEE-9FEF | 11.0 | Interoperability with government implementations |
+| 9FD6-9FE9 | 10.0 | 用於斯拉夫語轉寫的表意文字 |
+| 9FEA | 10.0 | 修正錯誤統合 |
+| 9FEB-9FED | 11.0 | 用於化學的表意文字 |
+| 9FEE-9FEF | 11.0 | 與政府實現的互操作性 |
 | 9FF0-9FFC | 13.0 | Zoological, chemical, and geological terms |
-| 4DB6-4DBF | 13.0 | Corrections of mistaken unifications |
-| 2A6D7-2A6DD | 13.0 | Gongche characters for Kunqu Opera |
+| 4DB6-4DBF | 13.0 | 修正錯誤統合 |
+| 2A6D7-2A6DD | 13.0 | 崑曲的工尺譜 |
 
 **用於斯拉夫語轉寫的漢表意文字。** URO 包括 20 個中日韓統一表意文字，即 U+9FD6 至 U+9FE9，用於將斯拉夫文文獻轉寫成中文。從 18 世紀到 20 世紀，俄羅斯和中華帝國之間重新開始接觸，導致斯拉夫文文學文件被翻譯成文言文和白話文。北京的俄羅斯傳教士是這一努力的推動者，其中許多字元是由第 14 批俄羅斯傳教士 (1858-1864) 的大修道院院長古里亞斯創造的。儘管一些現有的中日韓統一表意文字可用於轉寫斯拉夫語，但這 20 個字元與衆不同。這些字元中有許多是不尋常的，因為它們代表了中文中通常不存在的音節。
 
@@ -171,7 +171,7 @@ Unicode 标准包含一套統一的漢表意文字 (Han ideographic characters)�
 
 表意文字描述算法依賴於這樣一個事實，即幾乎所有的中日韓表意文字都可以被分解成更小的部分，而這些部分本身就是表意文字。Unicode 標準中已經編碼的表意文字的廣泛覆蓋意味着絕大多數未編碼的表意文字都可以用表意描述字元來表示。
 
-雖然表意文字描述序列主要是用來表示未編碼的表意文字，不應該在數據交換中用來表示已編碼的表意文字，但它們也有教學和分析的用途。例如，研究人員可能會選擇在資料庫中將 U+86D9 蛙表示為「⿰蟲圭」 ，以便與其他同聲旁的字（如 U+5A03 娃）建立聯繫。IRG 正在以這種方式使用表意描述序列，以幫助為其目前的工作提供一個第一近似的、由機器生成的統合集。
+雖然表意文字描述序列主要是用來表示未編碼的表意文字，不應該在數據交換中用來表示已編碼的表意文字，但它們也有教學和分析的用途。例如，研究人員可能會選擇在資料庫中將 U+86D9 蛙表示為「⿰虫圭」 ，以便與其他同聲旁的字（如 U+5A03 娃）建立聯繫。IRG 正在以這種方式使用表意描述序列，以幫助為其目前的工作提供一個第一近似的、由機器生成的統合集。
 
 （略）
 
