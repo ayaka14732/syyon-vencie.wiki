@@ -58,12 +58,12 @@ Unicode 标准包含一套統一的漢表意文字 (Han ideographic characters)�
 | 9FCC | 6.1 | 與商業實現的互操作性 |
 | 9FCD-9FCF | 8.0 | 與 TGH 2013 標準的互操作性 |
 | 9FD0 | 8.0 | 修正錯誤統合 |
-| 9FD1-9FD5 | 8.0 | Miscellaneous urgently needed characters |
+| 9FD1-9FD5 | 8.0 | 多種急用字元 |
 | 9FD6-9FE9 | 10.0 | 用於斯拉夫語轉寫的表意文字 |
 | 9FEA | 10.0 | 修正錯誤統合 |
 | 9FEB-9FED | 11.0 | 用於化學的表意文字 |
 | 9FEE-9FEF | 11.0 | 與政府實現的互操作性 |
-| 9FF0-9FFC | 13.0 | Zoological, chemical, and geological terms |
+| 9FF0-9FFC | 13.0 | 動物學、化學與地質學術語 |
 | 4DB6-4DBF | 13.0 | 修正錯誤統合 |
 | 2A6D7-2A6DD | 13.0 | 崑曲的工尺譜 |
 
